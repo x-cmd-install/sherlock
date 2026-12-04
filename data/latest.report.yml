@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.16.2"
   latestRelease: "v0.16.2"
   latestPrerelease: ""
-  collectedAt: 2026-12-03T23:13:26Z
+  collectedAt: 2026-12-04T12:26:07Z
 timeline:
   created: 2018-12-24
   lastCommit: 2026-12-03
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-09-08
   lastPrerelease: 
 popularity:
-  star: 120787
+  star: 120945
   watcher: 1535
-  fork: 13717
+  fork: 13725
   release: 3
   contributor: 283
-  pullRequest: 1759
+  pullRequest: 1760
   issue: 1217
 language:
   Python: 81648
@@ -29,39 +29,39 @@ language:
 totalBytes: 83938
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
     mergedPR: 3
-    openPR: 86
-    closedIssue: 9
+    openPR: 85
+    closedIssue: 8
     openIssue: 13
     commit: 3
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
     mergedPR: 3
-    openPR: 93
+    openPR: 94
     closedIssue: 10
     openIssue: 16
     commit: 4
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 1
     mergedPR: 5
-    openPR: 110
+    openPR: 111
     closedIssue: 12
     openIssue: 25
     commit: 9
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 1
     mergedPR: 7
-    openPR: 153
+    openPR: 154
     closedIssue: 17
     openIssue: 40
     commit: 12
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 1
     mergedPR: 23
     openPR: 227
@@ -69,23 +69,23 @@ recent:
     openIssue: 61
     commit: 39
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 2
     mergedPR: 120
-    openPR: 268
+    openPR: 269
     closedIssue: 141
     openIssue: 79
     commit: 397
 total:
   release: 3
   mergedPR: 753
-  openPR: 318
+  openPR: 319
   closedIssue: 1092
   openIssue: 125
   commit: 2942
 ---
 path: /home/runner/.x-repo/github.com/sherlock-project/sherlock
-collectedAt: 2026-12-03T23:13:29Z
+collectedAt: 2026-12-04T12:26:10Z
 loc:
   Json:
     code: 3456
@@ -236,4 +236,4 @@ checks:
       - 'Info:   0 out of   1 npmCommand dependencies pinned'
       - 'Info:   0 out of   7 pipCommand dependencies pinned'
 ---
-{"id":385056542,"author":{"login":"sdushantha","id":27065646,"node_id":"MDQ6VXNlcjI3MDY1NjQ2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOCbcoz84W838e","tag_name":"v0.16.2","target_commitish":"master","name":"v0.16.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-09-08T20:47:56Z","updated_at":"2026-09-08T20:55:37Z","published_at":"2026-09-08T20:54:15Z","assets":[],"body":"Release created because its been a long time since the previous one and several minor changes have been made.\r\n\r\nThank you for everyone's support! :heart: ","reactions":{"total_count":160,"+1":104,"-1":0,"laugh":8,"hooray":12,"confused":0,"heart":15,"rocket":9,"eyes":12}}
+{"id":385056542,"author":{"login":"sdushantha","id":27065646,"node_id":"MDQ6VXNlcjI3MDY1NjQ2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOCbcoz84W838e","tag_name":"v0.16.2","target_commitish":"master","name":"v0.16.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-09-08T20:47:56Z","updated_at":"2026-09-08T20:55:37Z","published_at":"2026-09-08T20:54:15Z","assets":[],"body":"Release created because its been a long time since the previous one and several minor changes have been made.\r\n\r\nThank you for everyone's support! :heart: ","reactions":{"total_count":162,"+1":105,"-1":0,"laugh":9,"hooray":12,"confused":0,"heart":15,"rocket":9,"eyes":12}}
