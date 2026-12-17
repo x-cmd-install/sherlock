@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 123,097 · **Forks**: 13,954 · **Open issues**: 1,221 · **Contributors**: 283
+- **Stars**: 123,191 · **Forks**: 13,967 · **Open issues**: 1,221 · **Contributors**: 283
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 753 · **Open PRs**: 328 · **Closed issues**: 1094 · **Open issues**: 127 · **Commits**: 2942
+- **Releases**: 3 · **Merged PRs**: 753 · **Open PRs**: 331 · **Closed issues**: 1094 · **Open issues**: 127 · **Commits**: 2942
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 1 | 58 | 6 | 7 | 1 |
-| last60d | 2026-10-17 | 0 | 3 | 105 | 11 | 17 | 4 |
-| 90d | 2026-09-17 | 0 | 4 | 116 | 13 | 19 | 4 |
-| last180d | 2026-06-19 | 1 | 7 | 158 | 18 | 40 | 12 |
-| 360d | 2025-12-21 | 1 | 23 | 235 | 40 | 63 | 39 |
-| last720d | 2024-12-26 | 2 | 118 | 278 | 143 | 81 | 396 |
+| 30d | 2026-11-17 | 0 | 1 | 57 | 6 | 7 | 1 |
+| last60d | 2026-10-18 | 0 | 3 | 108 | 11 | 17 | 4 |
+| 90d | 2026-09-18 | 0 | 4 | 119 | 13 | 19 | 4 |
+| last180d | 2026-06-20 | 1 | 7 | 161 | 18 | 40 | 12 |
+| 360d | 2025-12-22 | 1 | 23 | 237 | 40 | 63 | 39 |
+| last720d | 2024-12-27 | 2 | 118 | 281 | 143 | 80 | 395 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sherlock lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T10:49:00Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T04:14:16Z._
