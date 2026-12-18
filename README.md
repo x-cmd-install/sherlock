@@ -37,7 +37,7 @@ Lowest-scoring checks:
 ## Source
 
 - **Upstream**: <https://github.com/sherlock-project/sherlock>
-- **Homepage**: <https://sherlockproject.xyz>
+- **Homepage**: <https://sherlockproject.org>
 - **License**: MIT
 
 ## Release
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 123,191 · **Forks**: 13,967 · **Open issues**: 1,221 · **Contributors**: 283
+- **Stars**: 123,301 · **Forks**: 13,983 · **Open issues**: 1,221 · **Contributors**: 282
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 753 · **Open PRs**: 331 · **Closed issues**: 1094 · **Open issues**: 127 · **Commits**: 2942
+- **Releases**: 3 · **Merged PRs**: 753 · **Open PRs**: 330 · **Closed issues**: 1094 · **Open issues**: 127 · **Commits**: 2942
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 1 | 57 | 6 | 7 | 1 |
-| last60d | 2026-10-18 | 0 | 3 | 108 | 11 | 17 | 4 |
-| 90d | 2026-09-18 | 0 | 4 | 119 | 13 | 19 | 4 |
-| last180d | 2026-06-20 | 1 | 7 | 161 | 18 | 40 | 12 |
-| 360d | 2025-12-22 | 1 | 23 | 237 | 40 | 63 | 39 |
-| last720d | 2024-12-27 | 2 | 118 | 281 | 143 | 80 | 395 |
+| 30d | 2026-11-18 | 0 | 1 | 56 | 6 | 7 | 1 |
+| last60d | 2026-10-19 | 0 | 3 | 107 | 11 | 17 | 4 |
+| 90d | 2026-09-19 | 0 | 3 | 117 | 13 | 19 | 4 |
+| last180d | 2026-06-21 | 1 | 7 | 160 | 18 | 40 | 12 |
+| 360d | 2025-12-23 | 1 | 23 | 234 | 40 | 63 | 39 |
+| last720d | 2024-12-28 | 2 | 118 | 280 | 143 | 80 | 395 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sherlock lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:14:16Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T03:34:19Z._
