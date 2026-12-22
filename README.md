@@ -14,12 +14,12 @@ x install sherlock
 
 ## Code insight
 
-Total: **7,109** lines of code across **37** files in the top 5 languages.
+Total: **7,721** lines of code across **39** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 3,722 | 0 | 1 | 2 |
-| Python | 3,175 | 210 | 702 | 31 |
+| Json | 4,137 | 0 | 1 | 2 |
+| Python | 3,372 | 204 | 751 | 33 |
 | Html | 89 | 1 | 2 | 1 |
 | Toml | 63 | 2 | 11 | 1 |
 | Ini | 45 | 0 | 4 | 2 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.16.2` (2026-09-08)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 
 ## Popularity
 
-- **Stars**: 123,683 · **Forks**: 14,024 · **Open issues**: 1,224 · **Contributors**: 338
+- **Stars**: 123,818 · **Forks**: 13,981 · **Open issues**: 1,224 · **Contributors**: 342
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 826 · **Open PRs**: 102 · **Closed issues**: 1176 · **Open issues**: 48 · **Commits**: 3152
+- **Releases**: 3 · **Merged PRs**: 836 · **Open PRs**: 97 · **Closed issues**: 1191 · **Open issues**: 33 · **Commits**: 3174
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 9 | 37 | 12 | 1 | 24 |
-| last60d | 2026-10-22 | 0 | 43 | 42 | 29 | 2 | 85 |
-| 90d | 2026-09-22 | 0 | 47 | 45 | 33 | 2 | 94 |
-| last180d | 2026-06-24 | 1 | 66 | 49 | 56 | 5 | 117 |
-| 360d | 2025-12-26 | 1 | 93 | 75 | 94 | 12 | 163 |
-| last720d | 2024-12-31 | 2 | 191 | 88 | 207 | 19 | 605 |
+| 30d | 2026-11-22 | 0 | 19 | 39 | 11 | 1 | 36 |
+| last60d | 2026-10-23 | 0 | 53 | 43 | 30 | 1 | 97 |
+| 90d | 2026-09-23 | 0 | 57 | 46 | 34 | 1 | 106 |
+| last180d | 2026-06-25 | 1 | 75 | 50 | 57 | 4 | 129 |
+| 360d | 2025-12-27 | 1 | 103 | 73 | 98 | 8 | 175 |
+| last720d | 2025-01-01 | 2 | 201 | 85 | 214 | 12 | 627 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sherlock lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T03:32:22Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T05:06:16Z._
