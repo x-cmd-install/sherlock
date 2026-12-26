@@ -14,12 +14,12 @@ x install sherlock
 
 ## Code insight
 
-Total: **8,327** lines of code across **45** files in the top 5 languages.
+Total: **8,803** lines of code across **48** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 4,333 | 0 | 1 | 2 |
-| Python | 3,785 | 214 | 877 | 39 |
+| Json | 4,334 | 0 | 1 | 3 |
+| Python | 4,260 | 222 | 979 | 41 |
 | Html | 89 | 1 | 2 | 1 |
 | Toml | 63 | 2 | 11 | 1 |
 | Ini | 42 | 1 | 4 | 2 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.16.2` (2026-09-08)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
-- **Stars**: 124,058 · **Forks**: 14,003 · **Open issues**: 1,224 · **Contributors**: 360
+- **Stars**: 124,294 · **Forks**: 14,024 · **Open issues**: 1,225 · **Contributors**: 360
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 878 · **Open PRs**: 84 · **Closed issues**: 1192 · **Open issues**: 32 · **Commits**: 3348
+- **Releases**: 3 · **Merged PRs**: 879 · **Open PRs**: 89 · **Closed issues**: 1193 · **Open issues**: 32 · **Commits**: 3351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 46 | 39 | 12 | 0 | 88 |
-| last60d | 2026-10-25 | 0 | 82 | 43 | 29 | 0 | 151 |
-| 90d | 2026-09-25 | 0 | 87 | 45 | 34 | 0 | 161 |
-| last180d | 2026-06-27 | 1 | 106 | 48 | 58 | 3 | 184 |
-| 360d | 2025-12-29 | 1 | 137 | 68 | 99 | 7 | 236 |
-| last720d | 2025-01-03 | 2 | 235 | 80 | 214 | 11 | 779 |
+| 30d | 2026-11-26 | 0 | 47 | 45 | 13 | 0 | 90 |
+| last60d | 2026-10-27 | 0 | 81 | 49 | 30 | 0 | 153 |
+| 90d | 2026-09-27 | 0 | 88 | 50 | 34 | 0 | 163 |
+| last180d | 2026-06-29 | 1 | 105 | 54 | 59 | 2 | 186 |
+| 360d | 2025-12-31 | 1 | 138 | 73 | 100 | 7 | 238 |
+| last720d | 2025-01-05 | 2 | 236 | 85 | 214 | 11 | 782 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sherlock lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T04:30:32Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T04:07:13Z._
