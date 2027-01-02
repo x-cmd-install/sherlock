@@ -14,14 +14,14 @@ x install sherlock
 
 ## Code insight
 
-Total: **8,796** lines of code across **48** files in the top 5 languages.
+Total: **8,797** lines of code across **48** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 4,327 | 0 | 1 | 3 |
-| Python | 4,260 | 222 | 979 | 41 |
+| Python | 4,262 | 221 | 979 | 41 |
 | Html | 89 | 1 | 2 | 1 |
-| Toml | 63 | 2 | 11 | 1 |
+| Toml | 62 | 2 | 11 | 1 |
 | Ini | 42 | 1 | 4 | 2 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.16.2` (2026-09-08)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2027-01-02
 
 ## Popularity
 
-- **Stars**: 124,881 · **Forks**: 14,090 · **Open issues**: 1,257 · **Contributors**: 359
+- **Stars**: 124,995 · **Forks**: 14,108 · **Open issues**: 1,261 · **Contributors**: 359
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 860 · **Open PRs**: 102 · **Closed issues**: 1190 · **Open issues**: 67 · **Commits**: 3354
+- **Releases**: 3 · **Merged PRs**: 864 · **Open PRs**: 106 · **Closed issues**: 1190 · **Open issues**: 71 · **Commits**: 3366
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 26 | 55 | 7 | 35 | 46 |
-| last60d | 2026-11-02 | 0 | 63 | 62 | 27 | 35 | 151 |
-| 90d | 2026-10-03 | 0 | 68 | 63 | 31 | 35 | 159 |
-| last180d | 2026-07-05 | 1 | 86 | 67 | 56 | 37 | 186 |
-| 360d | 2026-01-06 | 1 | 119 | 86 | 95 | 42 | 240 |
-| last720d | 2025-01-11 | 2 | 217 | 98 | 209 | 46 | 785 |
+| 30d | 2026-12-03 | 0 | 30 | 59 | 7 | 39 | 54 |
+| last60d | 2026-11-03 | 0 | 67 | 67 | 27 | 39 | 159 |
+| 90d | 2026-10-04 | 0 | 72 | 68 | 31 | 39 | 167 |
+| last180d | 2026-07-06 | 1 | 90 | 72 | 56 | 41 | 194 |
+| 360d | 2026-01-07 | 1 | 123 | 90 | 95 | 46 | 248 |
+| last720d | 2025-01-12 | 2 | 221 | 102 | 209 | 50 | 797 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sherlock lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T04:55:30Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:27:18Z._
